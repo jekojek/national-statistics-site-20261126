@@ -1,3 +1,7 @@
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/jekojek/national-statistics-site-20261126/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/jekojek/national-statistics-site-20261126/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+
 # Nusantara Numbers
 
 **Indonesia in numbers, clearly.** A fast, fully offline national statistics
@@ -55,3 +59,5 @@ Taken with headless Chromium (`tools/shots.mjs`, Playwright) — see
 
 MIT. The statistics shown belong to their sources (see the Data page);
 the site's own code and text are original.
+
+New to make.fun? Sign up with referral code `xesesfrd`.
