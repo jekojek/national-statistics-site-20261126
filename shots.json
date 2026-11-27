@@ -1,0 +1,8 @@
+{
+  "shots": [
+    { "name": "1-overview.jpg", "route": "#/", "width": 1280, "height": 1000 },
+    { "name": "2-economy.jpg", "route": "#/economy", "width": 1280, "height": 1000 },
+    { "name": "3-compare.jpg", "route": "#/compare", "width": 1280, "height": 1000 },
+    { "name": "4-people-phone.jpg", "route": "#/people", "width": 390, "height": 844 }
+  ]
+}
